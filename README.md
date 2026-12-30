@@ -9,12 +9,12 @@ This capstone analyzes four years of sales data for EmporiUm, a virtual student 
 
 **Report pages and visuals:**
 - **Sales Overview:** line chart of sales across the full 2022–2025 data period
-- **Sales Detail:** sales by category, relative sales by state, and ranked books with author names; textbooks are excluded from the book list
+- **Sales Detail:** sales by category, relative sales by state & territory, and ranked books with author names; textbooks are excluded from the book list
 
 **Key findings:**
 - Sales become higher and more variable in 2025 than in the earlier years shown.
 - Technology & Accessories is the largest sales category, followed by Textbooks.
-- The state comparison shows $45.37 million in sales across the states represented in the report.
+- The state comparison shows $8 million in sales across the states represented in the report.
 - The book table lists the supplied general-audience titles and authors in rank order.
 
 **Business recommendations:**
