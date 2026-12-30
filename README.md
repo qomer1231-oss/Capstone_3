@@ -29,6 +29,6 @@ This capstone analyzes four years of sales data for EmporiUm, a virtual student 
 - book list.txt
 - README.md
 
-**Power BI Service report:** Add the class workspace report link after publication.
+**Power BI Service report:** (https://app.powerbi.com/groups/me/reports/71f8f4d5-9b33-4c2f-9e5a-b5283899d591/be75cb00140135860049?experience=power-bi)
 
 **Recording:** Add the 10-minute project walkthrough link after recording.
